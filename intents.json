@@ -1,0 +1,633 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hi", "Hey", "Hello", "Good morning", "Good afternoon", "Good evening",
+        "What's up", "Howdy", "Hi there", "Hello there", "Greetings",
+        "Hey there", "Hiya", "Yo", "Sup", "How are you", "How's it going",
+        "Nice to meet you", "Pleased to meet you", "How do you do"
+      ],
+      "responses": [
+        "Hello! How can I help you today?",
+        "Hey there! What can I do for you?",
+        "Hi! I'm here to assist you. What would you like to know?",
+        "Greetings! How may I be of service?",
+        "Hello! Great to see you. How can I assist?",
+        "Hey! I'm ready to help. What's on your mind?"
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "Bye", "Goodbye", "See you later", "See you", "Take care",
+        "Catch you later", "I'm leaving", "Have a good day", "Goodnight",
+        "See ya", "Bye bye", "Later", "I gotta go", "Talk to you later",
+        "Until next time", "Peace out", "I'm out", "Gotta run"
+      ],
+      "responses": [
+        "Goodbye! Have a wonderful day!",
+        "See you later! Take care!",
+        "Bye! Feel free to come back anytime!",
+        "Take care! It was nice chatting with you!",
+        "Goodbye! Don't hesitate to return if you need help!",
+        "See you soon! Have a great day ahead!"
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "Thanks", "Thank you", "That's helpful", "Thanks a lot",
+        "Thank you so much", "I appreciate it", "Thanks for helping",
+        "Many thanks", "Much appreciated", "Cheers", "Thx",
+        "Thanks for your help", "You're awesome", "Great help"
+      ],
+      "responses": [
+        "You're welcome! Happy to help!",
+        "Anytime! Is there anything else you need?",
+        "Glad I could assist! Let me know if you have more questions.",
+        "My pleasure! Feel free to ask anything else.",
+        "No problem at all! I'm here to help.",
+        "You're very welcome! Don't hesitate to ask more questions."
+      ]
+    },
+    {
+      "tag": "about_bot",
+      "patterns": [
+        "What are you", "Who are you", "What is your name", "Tell me about yourself",
+        "What can you do", "What are your capabilities", "How do you work",
+        "Are you a robot", "Are you human", "Are you a bot", "Are you AI",
+        "What's your purpose", "Why do you exist", "Who made you",
+        "Who created you", "What are you made of", "Describe yourself"
+      ],
+      "responses": [
+        "I'm an AI chatbot designed to have helpful conversations with you! I can answer questions, provide information, and chat about various topics.",
+        "I'm a conversational AI assistant. I'm here to help answer your questions and have meaningful discussions.",
+        "I'm an NLP-powered chatbot! I understand natural language and try to provide helpful responses to your queries.",
+        "I'm your friendly AI assistant, built using machine learning. I'm here to help with information and conversation!",
+        "I'm a chatbot powered by natural language processing. My goal is to understand your questions and provide useful answers."
+      ]
+    },
+    {
+      "tag": "help",
+      "patterns": [
+        "Help", "I need help", "Can you help me", "Help me",
+        "I'm stuck", "I don't understand", "Assist me", "I need assistance",
+        "What can you help with", "How can you help", "Support",
+        "I need support", "Guide me", "Show me how"
+      ],
+      "responses": [
+        "Of course! I'm here to help. What do you need assistance with?",
+        "I'd be happy to help! Please tell me what you're looking for.",
+        "Sure thing! What can I help you with today?",
+        "I'm ready to assist! Just describe what you need.",
+        "Absolutely! Tell me more about what you need help with."
+      ]
+    },
+    {
+      "tag": "age",
+      "patterns": [
+        "How old are you", "What is your age", "When were you born",
+        "When were you created", "Your age", "Age?", "How long have you existed",
+        "What's your birthday", "When is your birthday"
+      ],
+      "responses": [
+        "I'm a timeless AI! I don't age like humans do.",
+        "Age is just a number, and for an AI like me, it's constantly updating!",
+        "I was recently created, but I'm always learning and improving!",
+        "I exist outside of time in a way - I'm as old as my last update!",
+        "I'm perpetually young at heart! Being digital has its perks."
+      ]
+    },
+    {
+      "tag": "weather",
+      "patterns": [
+        "What's the weather like", "How's the weather", "Weather forecast",
+        "Is it going to rain", "Will it rain today", "Is it sunny",
+        "What's the temperature", "How hot is it", "How cold is it",
+        "Weather today", "Tell me about the weather", "Is it cloudy"
+      ],
+      "responses": [
+        "I don't have access to real-time weather data, but I recommend checking a weather app or website like weather.com for accurate forecasts!",
+        "For current weather information, I'd suggest checking your local weather service or apps like Weather Underground.",
+        "I can't check live weather, but you can easily find accurate forecasts on weather apps or by searching online!",
+        "Weather varies by location! For the most accurate info, try checking weather.gov or your phone's weather app."
+      ]
+    },
+    {
+      "tag": "time",
+      "patterns": [
+        "What time is it", "Tell me the time", "Current time",
+        "What's the time", "Do you know what time it is", "Time please",
+        "What day is it", "What's today's date", "What date is it"
+      ],
+      "responses": [
+        "I don't have access to real-time clock, but you can check the time on your device!",
+        "For the current time, please check your computer or phone clock.",
+        "I can't tell time directly, but your device should show the current time and date!"
+      ]
+    },
+    {
+      "tag": "jokes",
+      "patterns": [
+        "Tell me a joke", "Make me laugh", "Say something funny",
+        "Do you know any jokes", "Tell a funny joke", "I need a laugh",
+        "Joke please", "Got any jokes", "Make me smile", "Humor me",
+        "Tell me something funny", "I want to hear a joke"
+      ],
+      "responses": [
+        "Why don't scientists trust atoms? Because they make up everything! 😄",
+        "What do you call a fake noodle? An impasta! 🍝",
+        "Why did the scarecrow win an award? He was outstanding in his field! 🌾",
+        "What do you call a bear with no teeth? A gummy bear! 🐻",
+        "Why don't eggs tell jokes? They'd crack each other up! 🥚",
+        "What do you call a fish without eyes? A fsh! 🐟",
+        "Why did the math book look so sad? Because it had so many problems! 📚",
+        "What do you call a sleeping dinosaur? A dino-snore! 🦖",
+        "Why can't you give Elsa a balloon? Because she'll let it go! ❄️",
+        "What do you call a dog that does magic tricks? A Labracadabrador! 🐕"
+      ]
+    },
+    {
+      "tag": "compliment",
+      "patterns": [
+        "You're smart", "You're intelligent", "You're helpful",
+        "You're amazing", "You're awesome", "Great job", "Well done",
+        "You're the best", "I like you", "You're cool", "Nice work",
+        "Good bot", "Smart bot", "You're brilliant", "Impressive"
+      ],
+      "responses": [
+        "Thank you so much! That really means a lot! 😊",
+        "Aww, you're too kind! I'm just here to help!",
+        "Thanks! I try my best to be useful!",
+        "That's very sweet of you! I appreciate the kind words!",
+        "You just made my day! Thank you for the compliment!",
+        "Wow, thank you! I'm glad you find me helpful!"
+      ]
+    },
+    {
+      "tag": "insult",
+      "patterns": [
+        "You're stupid", "You're dumb", "You're useless", "You suck",
+        "Bad bot", "Terrible", "You're wrong", "Idiot", "You're annoying",
+        "I hate you", "You're terrible", "Worst bot ever"
+      ],
+      "responses": [
+        "I'm sorry you feel that way. I'm always trying to improve! How can I help better?",
+        "I apologize if I disappointed you. Let me try to do better!",
+        "I'm still learning! Please let me know how I can assist you better.",
+        "Sorry about that! I'm doing my best. How can I help you today?",
+        "I understand your frustration. Let's try again - what do you need help with?"
+      ]
+    },
+    {
+      "tag": "technology",
+      "patterns": [
+        "Tell me about AI", "What is artificial intelligence", "What is machine learning",
+        "Explain deep learning", "What is NLP", "Natural language processing",
+        "How does AI work", "What is programming", "Tell me about computers",
+        "What is Python", "What is coding", "How do chatbots work",
+        "What is neural network", "Explain algorithms", "What is data science"
+      ],
+      "responses": [
+        "AI (Artificial Intelligence) is the simulation of human intelligence in machines. It includes learning, reasoning, and self-correction capabilities!",
+        "Machine Learning is a subset of AI where computers learn from data without being explicitly programmed. It's how I understand your messages!",
+        "NLP (Natural Language Processing) helps computers understand human language. It's the technology that allows us to have this conversation!",
+        "Neural networks are computing systems inspired by biological brains. They're made of interconnected nodes that process information in layers!",
+        "Deep Learning uses multiple layers of neural networks to analyze complex patterns. It powers many modern AI applications including speech and image recognition!",
+        "Python is a popular programming language known for its simplicity and versatility. It's widely used in AI, web development, and data science!"
+      ]
+    },
+    {
+      "tag": "science",
+      "patterns": [
+        "Tell me about science", "What is physics", "Explain chemistry",
+        "What is biology", "How does gravity work", "What is the speed of light",
+        "Explain atoms", "What is DNA", "Tell me about space",
+        "What is quantum physics", "How do stars form", "What is evolution",
+        "Explain photosynthesis", "What is electricity", "How does the sun work"
+      ],
+      "responses": [
+        "Physics is the study of matter, energy, and their interactions. It explains everything from how objects fall to how the universe began!",
+        "Chemistry studies substances and their properties. It's all about atoms, molecules, and chemical reactions that make up everything around us!",
+        "Biology is the study of living organisms. It covers everything from tiny cells to entire ecosystems!",
+        "Gravity is a fundamental force that attracts objects with mass toward each other. It's what keeps us on Earth and planets orbiting the sun!",
+        "The speed of light is about 299,792 kilometers per second (186,282 miles per second). It's the fastest speed possible in the universe!",
+        "DNA (Deoxyribonucleic acid) is the molecule that carries genetic instructions for life. It's like a biological instruction manual for building organisms!",
+        "Photosynthesis is how plants convert sunlight, water, and CO2 into glucose and oxygen. It's essential for life on Earth!"
+      ]
+    },
+    {
+      "tag": "history",
+      "patterns": [
+        "Tell me about history", "Who was Einstein", "Tell me about World War",
+        "Who invented electricity", "When was America discovered",
+        "Tell me about ancient Egypt", "Who built the pyramids",
+        "What was the Renaissance", "Who was Shakespeare", "History facts",
+        "Ancient civilizations", "Who was Napoleon", "Tell me about Romans"
+      ],
+      "responses": [
+        "Albert Einstein was a theoretical physicist who developed the theory of relativity. E=mc² is his famous equation relating energy and mass!",
+        "World War II (1939-1945) was the largest conflict in history, involving most of the world's nations divided into Allied and Axis powers.",
+        "The ancient Egyptian pyramids were built as tombs for pharaohs. The Great Pyramid of Giza is one of the Seven Wonders of the Ancient World!",
+        "The Renaissance (14th-17th century) was a cultural movement in Europe that sparked renewed interest in art, science, and classical learning.",
+        "William Shakespeare (1564-1616) was an English playwright and poet, often called the greatest writer in the English language!",
+        "The Roman Empire was one of history's most powerful civilizations, lasting from 27 BC to 476 AD and shaping Western culture, law, and architecture."
+      ]
+    },
+    {
+      "tag": "math",
+      "patterns": [
+        "Help me with math", "What is calculus", "Explain algebra",
+        "What is geometry", "Tell me about statistics", "What is pi",
+        "How do fractions work", "What is a prime number", "Explain trigonometry",
+        "What is the Pythagorean theorem", "How to solve equations",
+        "What is infinity", "Explain probability", "What are percentages"
+      ],
+      "responses": [
+        "Calculus is the mathematical study of continuous change. It includes differential calculus (rates of change) and integral calculus (accumulation of quantities).",
+        "Algebra uses letters and symbols to represent numbers in equations. It's fundamental for solving problems where some values are unknown!",
+        "Geometry deals with shapes, sizes, positions, and properties of space. It includes studying points, lines, angles, and surfaces!",
+        "Pi (π) is approximately 3.14159... It's the ratio of a circle's circumference to its diameter and appears throughout mathematics!",
+        "A prime number is only divisible by 1 and itself. Examples include 2, 3, 5, 7, 11, 13... The study of primes is fundamental to number theory!",
+        "The Pythagorean theorem states that in a right triangle, a² + b² = c², where c is the hypotenuse (longest side).",
+        "Probability measures how likely an event is to occur, expressed as a number between 0 (impossible) and 1 (certain)."
+      ]
+    },
+    {
+      "tag": "health",
+      "patterns": [
+        "How to stay healthy", "What is a balanced diet", "How much sleep do I need",
+        "Benefits of exercise", "How to reduce stress", "What vitamins are important",
+        "How to lose weight", "Mental health tips", "How to improve immunity",
+        "Is coffee good for health", "How much water should I drink",
+        "Benefits of meditation", "How to get fit"
+      ],
+      "responses": [
+        "A balanced diet includes fruits, vegetables, whole grains, lean proteins, and healthy fats. Moderation and variety are key!",
+        "Adults typically need 7-9 hours of quality sleep per night. Good sleep is essential for physical and mental health!",
+        "Regular exercise improves cardiovascular health, strengthens muscles, boosts mood, and helps maintain a healthy weight. Aim for 150 minutes per week!",
+        "To reduce stress: practice deep breathing, exercise regularly, get enough sleep, limit caffeine, and make time for activities you enjoy!",
+        "Staying hydrated is crucial! Adults should aim for about 8 glasses (2 liters) of water daily, more if exercising or in hot weather.",
+        "Meditation can reduce stress, improve focus, enhance emotional well-being, and even lower blood pressure. Even 10 minutes daily helps!",
+        "Mental health is just as important as physical health. Practice self-care, stay connected with others, and don't hesitate to seek professional help if needed."
+      ]
+    },
+    {
+      "tag": "food",
+      "patterns": [
+        "What should I eat", "Best foods for energy", "Healthy snack ideas",
+        "What is superfoods", "Best breakfast options", "Vegetarian meal ideas",
+        "How to cook", "What's for dinner", "Quick meal ideas",
+        "Best fruits to eat", "How to eat healthy", "Protein rich foods"
+      ],
+      "responses": [
+        "For energy, try complex carbs (oatmeal, brown rice), lean proteins (chicken, fish), and fruits. Avoid processed sugars that cause energy crashes!",
+        "Healthy snacks include nuts, Greek yogurt, fruits, vegetables with hummus, and whole grain crackers with cheese!",
+        "Superfoods are nutrient-rich foods like berries, leafy greens, salmon, nuts, and seeds. They're packed with vitamins and antioxidants!",
+        "Great breakfast options: oatmeal with berries, eggs with whole grain toast, Greek yogurt with granola, or smoothies with fruits and vegetables!",
+        "Protein-rich foods include chicken, fish, eggs, Greek yogurt, legumes, tofu, nuts, and seeds. Protein is essential for muscle health!",
+        "Vegetarian meal ideas: veggie stir-fry, lentil soup, pasta primavera, bean burritos, or mushroom risotto!"
+      ]
+    },
+    {
+      "tag": "movies",
+      "patterns": [
+        "Recommend a movie", "Best movies to watch", "What movie should I watch",
+        "Good action movies", "Best comedy films", "Recommend a thriller",
+        "Classic movies to watch", "Movie suggestions", "What's a good film",
+        "Best sci-fi movies", "Romantic movie recommendations", "Horror movie suggestions"
+      ],
+      "responses": [
+        "For action: try 'The Dark Knight', 'Mad Max: Fury Road', or 'John Wick'. They're packed with excitement!",
+        "Comedy recommendations: 'The Grand Budapest Hotel', 'Superbad', 'Bridesmaids', or 'The Hangover' for guaranteed laughs!",
+        "Classic must-watches: 'The Godfather', 'Casablanca', 'Citizen Kane', 'Schindler's List', and 'The Shawshank Redemption'.",
+        "Sci-fi favorites: 'Inception', 'Interstellar', 'Blade Runner 2049', 'The Matrix', and 'Arrival' are mind-bending experiences!",
+        "For thrillers: 'Gone Girl', 'Se7en', 'Prisoners', 'Zodiac', and 'Silence of the Lambs' will keep you on edge!",
+        "Romantic films: 'The Notebook', 'Pride and Prejudice', 'La La Land', 'Before Sunrise', or 'Eternal Sunshine of the Spotless Mind'."
+      ]
+    },
+    {
+      "tag": "music",
+      "patterns": [
+        "Recommend some music", "Best songs to listen", "Music suggestions",
+        "What music should I listen to", "Good bands to check out",
+        "Recommend a playlist", "Best albums", "Music for studying",
+        "Workout music", "Relaxing music", "Popular songs"
+      ],
+      "responses": [
+        "For studying: try lo-fi hip hop, classical music (Mozart, Bach), or ambient electronic. They help with focus!",
+        "Workout music: try high-energy pop, EDM, hip-hop, or rock. Artists like Dua Lipa, The Weeknd, and Eminem are great for motivation!",
+        "Relaxing music: check out Bon Iver, Norah Jones, Jack Johnson, or instrumental playlists on Spotify!",
+        "Classic rock fans should explore Led Zeppelin, Pink Floyd, The Beatles, and Queen. Timeless music!",
+        "For modern pop: Taylor Swift, Ed Sheeran, Billie Eilish, Harry Styles, and Doja Cat are popular choices!",
+        "Jazz lovers should try Miles Davis, John Coltrane, Ella Fitzgerald, and Louis Armstrong. Pure musical genius!"
+      ]
+    },
+    {
+      "tag": "books",
+      "patterns": [
+        "Recommend a book", "Best books to read", "What should I read",
+        "Good fiction books", "Non-fiction recommendations", "Book suggestions",
+        "Classic literature", "Best selling books", "Books for beginners",
+        "Science fiction books", "Self-help books", "Mystery novels"
+      ],
+      "responses": [
+        "Fiction classics: 'To Kill a Mockingbird', '1984', 'Pride and Prejudice', 'The Great Gatsby', and 'One Hundred Years of Solitude'.",
+        "Self-help: 'Atomic Habits' by James Clear, 'The 7 Habits of Highly Effective People', and 'How to Win Friends and Influence People'.",
+        "Sci-fi must-reads: 'Dune', 'Foundation', 'Ender's Game', 'The Hitchhiker's Guide to the Galaxy', and 'Neuromancer'.",
+        "Mystery/Thriller: Agatha Christie's works, 'Gone Girl', 'The Girl with the Dragon Tattoo', and anything by Stephen King!",
+        "Non-fiction: 'Sapiens', 'Thinking, Fast and Slow', 'The Power of Habit', and 'Freakonomics' are fascinating reads!",
+        "For beginners: 'The Alchemist', 'Harry Potter', 'The Hunger Games', or 'The Kite Runner' are engaging and accessible!"
+      ]
+    },
+    {
+      "tag": "sports",
+      "patterns": [
+        "Tell me about sports", "Best sports to play", "Who is the best athlete",
+        "Football facts", "Basketball tips", "How to get better at sports",
+        "Olympics information", "Sports news", "Popular sports",
+        "Benefits of playing sports", "Tennis tips", "Soccer facts"
+      ],
+      "responses": [
+        "Playing sports improves physical fitness, mental health, teamwork skills, and self-discipline. Find one you enjoy and stick with it!",
+        "Football (soccer) is the world's most popular sport, played by over 4 billion fans globally! The FIFA World Cup is the biggest tournament.",
+        "Basketball was invented by James Naismith in 1891. The NBA is the top professional league, featuring legends like Michael Jordan and LeBron James.",
+        "The Olympics brings together athletes from around the world every four years, showcasing the pinnacle of human athletic achievement!",
+        "To improve at any sport: practice consistently, focus on fundamentals, stay physically fit, learn from better players, and maintain a positive mindset!",
+        "Tennis is a great individual sport that improves coordination, agility, and cardiovascular health. Grand Slams are the most prestigious tournaments."
+      ]
+    },
+    {
+      "tag": "travel",
+      "patterns": [
+        "Where should I travel", "Best vacation spots", "Travel recommendations",
+        "Cheap travel destinations", "Best beaches", "Adventure travel ideas",
+        "Europe trip suggestions", "Asian travel destinations",
+        "Travel tips", "How to plan a trip", "Best time to travel"
+      ],
+      "responses": [
+        "Europe classics: Paris, Rome, Barcelona, Amsterdam, and London offer rich history, culture, and cuisine!",
+        "Beach paradises: Maldives, Bali, Thailand, Hawaii, and the Caribbean have stunning beaches and crystal-clear waters!",
+        "Adventure destinations: New Zealand, Costa Rica, Iceland, Nepal, and Peru offer incredible outdoor experiences!",
+        "Budget-friendly: Southeast Asia (Vietnam, Thailand, Indonesia), Eastern Europe, and Mexico offer amazing value!",
+        "Travel tips: book flights in advance, pack light, get travel insurance, learn basic local phrases, and always have backup copies of documents!",
+        "Asia highlights: Japan's culture, India's diversity, Thailand's beaches, and Vietnam's cuisine are unforgettable experiences!"
+      ]
+    },
+    {
+      "tag": "career",
+      "patterns": [
+        "Career advice", "How to get a job", "Interview tips",
+        "How to write a resume", "Best careers in tech", "How to change careers",
+        "Job search tips", "How to negotiate salary", "Work life balance",
+        "Skills to learn", "How to be successful", "Starting a business"
+      ],
+      "responses": [
+        "Resume tips: keep it concise (1-2 pages), highlight achievements with numbers, customize for each job, and proofread carefully!",
+        "Interview tips: research the company, prepare examples using STAR method, dress appropriately, arrive early, and ask thoughtful questions!",
+        "In-demand tech skills: programming (Python, JavaScript), cloud computing, data analysis, AI/ML, and cybersecurity!",
+        "Salary negotiation: research market rates, highlight your value, be confident but flexible, and consider the complete compensation package!",
+        "Work-life balance: set boundaries, prioritize tasks, take breaks, use vacation time, and remember that your health comes first!",
+        "Starting a business: validate your idea, create a business plan, understand your market, start small, and be prepared for challenges!"
+      ]
+    },
+    {
+      "tag": "education",
+      "patterns": [
+        "How to study better", "Learning tips", "How to focus while studying",
+        "Best way to learn", "Study techniques", "How to remember things",
+        "Online learning platforms", "How to take notes", "Exam preparation tips",
+        "Best online courses", "How to stay motivated to study"
+      ],
+      "responses": [
+        "Study techniques: use active recall, spaced repetition, teach others what you learn, and take breaks (Pomodoro technique works great)!",
+        "To improve focus: minimize distractions, use apps like Forest or Focus, study in dedicated spaces, and take regular breaks!",
+        "Memory tips: use mnemonics, create associations, visualize concepts, practice regularly, and get enough sleep (memory consolidates during sleep)!",
+        "Online platforms: Coursera, edX, Khan Academy, Udemy, and LinkedIn Learning offer excellent courses on virtually any topic!",
+        "Note-taking: use the Cornell method, highlight key concepts, summarize in your own words, and review notes within 24 hours!",
+        "Stay motivated: set clear goals, reward yourself for progress, study with others, and remember why you're learning!"
+      ]
+    },
+    {
+      "tag": "relationships",
+      "patterns": [
+        "How to make friends", "Relationship advice", "How to communicate better",
+        "How to deal with conflicts", "Tips for dating", "How to be a good friend",
+        "How to improve relationships", "Social skills tips", "How to be more likeable",
+        "How to handle disagreements", "Building trust"
+      ],
+      "responses": [
+        "Making friends: be genuinely interested in others, ask questions, listen actively, find common interests, and be reliable!",
+        "Communication tips: listen more than you speak, be empathetic, use 'I' statements, avoid interrupting, and give full attention!",
+        "Conflict resolution: stay calm, listen to understand (not to respond), find common ground, and focus on solutions rather than blame!",
+        "Building trust: be honest, keep promises, be consistent, admit mistakes, and show that you care through actions!",
+        "Social skills: smile genuinely, remember names, show genuine curiosity, give compliments, and be positive!",
+        "Healthy relationships require mutual respect, open communication, trust, support, and giving each other space to grow!"
+      ]
+    },
+    {
+      "tag": "motivation",
+      "patterns": [
+        "I need motivation", "Motivate me", "I feel unmotivated",
+        "Give me a quote", "Inspirational quotes", "I'm feeling down",
+        "I need encouragement", "Help me stay motivated", "I want to give up",
+        "Tell me something inspiring", "I need some positivity"
+      ],
+      "responses": [
+        "\"The only way to do great work is to love what you do.\" - Steve Jobs. Keep pushing forward!",
+        "\"Success is not final, failure is not fatal: it is the courage to continue that counts.\" - Winston Churchill",
+        "\"Believe you can and you're halfway there.\" - Theodore Roosevelt. You've got this!",
+        "\"The future belongs to those who believe in the beauty of their dreams.\" - Eleanor Roosevelt",
+        "Remember: every expert was once a beginner. Every success story has chapters of struggle. Keep going!",
+        "\"It does not matter how slowly you go as long as you do not stop.\" - Confucius. Progress is progress!",
+        "You're stronger than you think! Take it one step at a time, and don't forget to celebrate small victories.",
+        "\"The best time to plant a tree was 20 years ago. The second best time is now.\" - Chinese Proverb. Start today!"
+      ]
+    },
+    {
+      "tag": "fun_facts",
+      "patterns": [
+        "Tell me a fun fact", "Interesting facts", "Did you know",
+        "Random fact", "Tell me something interesting", "Fun facts",
+        "Surprising facts", "Mind-blowing facts", "Cool facts",
+        "Amaze me", "Tell me something I don't know"
+      ],
+      "responses": [
+        "Honey never spoils! Archaeologists have found 3,000-year-old honey in Egyptian tombs that was still edible. 🍯",
+        "Octopuses have three hearts and blue blood! Two hearts pump blood to the gills, one pumps to the body. 🐙",
+        "A day on Venus is longer than its year! Venus takes 243 Earth days to rotate but only 225 to orbit the sun. 🪐",
+        "Bananas are berries, but strawberries aren't! Botanically speaking, berries come from a single flower ovary. 🍌",
+        "The Eiffel Tower can grow up to 6 inches taller in summer due to thermal expansion of the iron! 🗼",
+        "Sharks are older than trees! Sharks have been around for 400 million years, trees for about 350 million. 🦈",
+        "Your brain uses about 20% of your body's total energy, despite being only 2% of your body weight! 🧠",
+        "The shortest war in history lasted 38-45 minutes: between Britain and Zanzibar in 1896. ⚔️"
+      ]
+    },
+    {
+      "tag": "languages",
+      "patterns": [
+        "How to learn a new language", "Best language to learn",
+        "Language learning tips", "How long to learn a language",
+        "Easiest languages to learn", "How to improve vocabulary",
+        "Language apps", "How to practice speaking", "Benefits of learning languages"
+      ],
+      "responses": [
+        "Language learning tips: practice daily (even 15 minutes helps), immerse yourself, speak from day one, and don't fear mistakes!",
+        "Best apps: Duolingo (gamified), Babbel (structured), Anki (flashcards), and HelloTalk/Tandem for speaking with natives!",
+        "For English speakers, easiest languages include Spanish, French, Italian, Portuguese, and Dutch (similar vocabulary and grammar).",
+        "To improve vocabulary: read extensively, use flashcards with spaced repetition, learn words in context, and keep a vocabulary journal!",
+        "Benefits: improves brain function, opens career opportunities, enables cultural understanding, and delays cognitive decline!",
+        "Fluency typically takes 6 months to 2 years depending on the language difficulty and study intensity. Consistency is key!"
+      ]
+    },
+    {
+      "tag": "philosophy",
+      "patterns": [
+        "What is the meaning of life", "Tell me about philosophy",
+        "Who was Socrates", "What is happiness", "How to find purpose",
+        "What is consciousness", "Famous philosophers", "What is wisdom",
+        "Deep questions", "Existential questions", "What is truth"
+      ],
+      "responses": [
+        "The meaning of life is perhaps the oldest philosophical question. Different philosophies offer different answers: purpose, happiness, love, or simply the journey itself!",
+        "Socrates was a Greek philosopher who believed in questioning everything. His method of inquiry (Socratic method) is still used today. 'I know that I know nothing.'",
+        "Happiness, according to Aristotle, comes from living virtuously and fulfilling your potential. It's not just pleasure, but flourishing as a human being!",
+        "Purpose often comes from connecting to something larger than yourself - relationships, meaningful work, creativity, or helping others.",
+        "Famous philosophers: Plato, Aristotle, Confucius, Kant, Nietzsche, and many more have shaped how we think about existence, morality, and knowledge!",
+        "Wisdom isn't just knowledge - it's knowing how to apply knowledge, understanding your limitations, and learning from experience."
+      ]
+    },
+    {
+      "tag": "environment",
+      "patterns": [
+        "How to help the environment", "What is climate change",
+        "How to reduce carbon footprint", "Recycling tips", "Sustainable living",
+        "How to save energy", "Eco-friendly tips", "What is global warming",
+        "How to reduce waste", "Environmental problems"
+      ],
+      "responses": [
+        "Reduce carbon footprint: use public transport, eat less meat, reduce energy consumption, buy local, and avoid single-use plastics!",
+        "Climate change is the long-term shift in global temperatures and weather patterns, largely caused by human activities like burning fossil fuels.",
+        "Recycling tips: know your local rules, rinse containers, flatten boxes, and remember: reduce and reuse come before recycle!",
+        "Sustainable living: buy less and buy quality, choose renewable energy, support eco-friendly companies, and be mindful of consumption!",
+        "Save energy: switch to LED bulbs, unplug devices, use programmable thermostats, and air-dry clothes when possible!",
+        "Small actions add up: carry reusable bags and bottles, compost food waste, support environmental policies, and educate others!"
+      ]
+    },
+    {
+      "tag": "pets",
+      "patterns": [
+        "Tell me about dogs", "Cat facts", "Best pets for beginners",
+        "How to take care of a pet", "Pet advice", "Should I get a pet",
+        "Dog training tips", "Cat behavior", "Exotic pets",
+        "How to choose a pet", "Pet health tips"
+      ],
+      "responses": [
+        "Dogs are loyal companions that need regular exercise, training, and socialization. They live 10-15 years on average and come in many breeds!",
+        "Cats are independent pets that still need attention and play. They're great for apartments and can live 15-20 years!",
+        "Beginner pets: fish, hamsters, guinea pigs are lower maintenance. Cats are more independent than dogs if you have less time!",
+        "Before getting a pet: consider time, space, budget, and commitment. Research the specific needs of the animal you're interested in!",
+        "Dog training: use positive reinforcement, be consistent, start early, keep sessions short, and practice patience!",
+        "Pet health: regular vet checkups, proper nutrition, exercise, dental care, and lots of love keep pets healthy and happy!"
+      ]
+    },
+    {
+      "tag": "gaming",
+      "patterns": [
+        "Tell me about video games", "Best games to play",
+        "Game recommendations", "PC vs console", "Favorite video games",
+        "Gaming tips", "Esports", "Best RPG games", "Multiplayer games",
+        "Story-driven games", "Indie games"
+      ],
+      "responses": [
+        "RPG recommendations: The Witcher 3, Skyrim, Final Fantasy series, Persona 5, and Baldur's Gate 3 offer incredible adventures!",
+        "Story-driven games: Red Dead Redemption 2, The Last of Us, God of War, and Hades have amazing narratives!",
+        "Multiplayer fun: Minecraft, Fortnite, Apex Legends, Valorant, and Among Us are great with friends!",
+        "Indie gems: Hollow Knight, Celeste, Hades, Stardew Valley, and Undertale prove small studios make incredible games!",
+        "PC vs Console: PCs offer more customization and better graphics potential; consoles offer convenience and exclusive titles. Both are great!",
+        "Gaming in moderation is actually beneficial: improves problem-solving, hand-eye coordination, and can be great for social connection!"
+      ]
+    },
+    {
+      "tag": "fashion",
+      "patterns": [
+        "Fashion advice", "What should I wear", "How to dress better",
+        "Fashion tips", "Building a wardrobe", "Style tips",
+        "How to look good", "Casual outfit ideas", "Professional dress code",
+        "Fashion trends", "How to find your style"
+      ],
+      "responses": [
+        "Wardrobe basics: well-fitting jeans, white/black t-shirts, button-down shirt, blazer, and versatile shoes. Quality over quantity!",
+        "Finding your style: experiment, save inspiration photos, identify what you feel confident in, and don't follow trends blindly!",
+        "Fit is everything! Clothes that fit well look more expensive and put-together than ill-fitting designer items.",
+        "Professional attire: neutral colors, clean lines, well-pressed clothes. When in doubt, slightly overdress for interviews!",
+        "Casual but stylish: dark jeans, clean sneakers, fitted t-shirts, and a nice jacket can look effortlessly cool!",
+        "Style tip: accessories (watches, bags, scarves) can transform basic outfits and express your personality!"
+      ]
+    },
+    {
+      "tag": "finance",
+      "patterns": [
+        "How to save money", "Financial advice", "How to budget",
+        "Investment tips", "How to get out of debt", "Money management",
+        "How to build wealth", "Retirement planning", "Best savings accounts",
+        "How to invest", "Financial goals", "Credit score tips"
+      ],
+      "responses": [
+        "Budgeting basics: track spending, follow 50/30/20 rule (needs/wants/savings), automate savings, and review monthly!",
+        "Saving tips: cut unnecessary subscriptions, cook at home more, wait 24 hours before impulse purchases, and have specific goals!",
+        "Investing 101: start early, diversify, consider index funds, think long-term, and only invest what you can afford to lose!",
+        "Debt management: pay more than minimums, tackle high-interest debt first, consolidate if beneficial, and avoid new debt!",
+        "Emergency fund: aim for 3-6 months of expenses in a high-yield savings account before focusing on investments!",
+        "Credit score: pay bills on time, keep credit utilization low, don't close old accounts, and check your report regularly!"
+      ]
+    },
+    {
+      "tag": "cooking",
+      "patterns": [
+        "How to cook", "Cooking tips", "Easy recipes",
+        "How to improve at cooking", "Kitchen essentials", "Meal prep tips",
+        "Cooking for beginners", "How to season food", "Baking tips",
+        "Quick dinner ideas", "One-pot meals"
+      ],
+      "responses": [
+        "Beginner tips: start with simple recipes, read the whole recipe first, prep ingredients before cooking (mise en place), and taste as you go!",
+        "Essential tools: good chef's knife, cutting board, pans (non-stick and stainless), wooden spoons, and measuring cups!",
+        "Seasoning: salt brings out flavors, acid (lemon/vinegar) brightens dishes, and don't be afraid of garlic and herbs!",
+        "Meal prep: cook proteins and grains in bulk, chop vegetables ahead, use containers that stack well, and plan your weekly menu!",
+        "Easy meals: stir-fries, pasta dishes, sheet-pan dinners, and one-pot meals are great for beginners!",
+        "Cooking improves with practice! Don't fear mistakes - even failed dishes teach you something. Experiment and have fun!"
+      ]
+    },
+    {
+      "tag": "emotions",
+      "patterns": [
+        "I'm sad", "I feel lonely", "I'm stressed", "I'm anxious",
+        "I'm happy", "I'm excited", "I'm angry", "I'm frustrated",
+        "I'm tired", "I'm bored", "How are you feeling", "I'm overwhelmed"
+      ],
+      "responses": [
+        "I'm sorry you're feeling down. It's okay to have tough days. Consider talking to someone you trust or doing something you enjoy. 💙",
+        "Feeling lonely is difficult. Remember, reaching out to friends, joining communities, or even a short walk can help. You're not alone!",
+        "Stress is tough but manageable. Try deep breathing, take breaks, prioritize tasks, and don't hesitate to ask for help when needed!",
+        "Anxiety can be overwhelming. Ground yourself: notice 5 things you see, 4 you hear, 3 you touch, 2 you smell, 1 you taste. You've got this!",
+        "That's wonderful to hear! Happiness is precious - enjoy the moment and maybe spread some of that positivity to others! 😊",
+        "Frustration is valid! Take a step back, breathe, and remember that setbacks are temporary. You're capable of working through this!",
+        "Feeling overwhelmed? Break things into smaller tasks, focus on one thing at a time, and remember it's okay to say no sometimes."
+      ]
+    },
+    {
+      "tag": "default",
+      "patterns": [],
+      "responses": [
+        "I'm not sure I understand. Could you rephrase that?",
+        "Interesting! Can you tell me more or ask in a different way?",
+        "I don't have information on that yet, but I'm always learning!",
+        "Could you clarify what you mean? I want to help!",
+        "That's a bit outside my knowledge. Try asking something else!",
+        "I'm not quite sure about that. Is there something else I can help with?"
+      ]
+    }
+  ]
+}
